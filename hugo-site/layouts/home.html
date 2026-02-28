@@ -1,0 +1,69 @@
+{{ define "main" }}
+
+  {{/* ── Company intro ── */}}
+  <section class="tc ph3 ph5-l pv5 center" style="max-width:52rem;">
+    <p class="f4 f3-l lh-copy light-silver mb0">
+      {{ .Content }}
+    </p>
+  </section>
+
+  {{/* ── Stats bar ── */}}
+  <section class="stats-bar ph3 ph5-l">
+    <div class="stat-item">
+      <div class="stat-item__number">500+</div>
+      <div class="stat-item__label">{{ i18n "stat_clients" | default "Clients Served" }}</div>
+    </div>
+    <div class="stat-item">
+      <div class="stat-item__number">10+</div>
+      <div class="stat-item__label">{{ i18n "stat_years" | default "Years Experience" }}</div>
+    </div>
+    <div class="stat-item">
+      <div class="stat-item__number">24/7</div>
+      <div class="stat-item__label">{{ i18n "stat_support" | default "Emergency Support" }}</div>
+    </div>
+    <div class="stat-item">
+      <div class="stat-item__number">98%</div>
+      <div class="stat-item__label">{{ i18n "stat_uptime" | default "Uptime Guaranteed" }}</div>
+    </div>
+  </section>
+
+  {{/* ── Two choice cards ── */}}
+  <section class="ph3 ph4-l pv5 center" style="max-width:64rem;">
+    <div class="choice-grid">
+
+      {{/* Services card */}}
+      <a href="{{ "services/" | relLangURL }}" class="choice-card no-underline">
+        <div class="choice-card__img-wrap">
+          <img src="/images/hero-services.jpg" alt="{{ i18n "nav_services" | default "Services" }}" class="choice-card__img" />
+          <div class="choice-card__overlay"></div>
+        </div>
+        <div class="choice-card__body">
+          <div class="choice-card__icon">🔧</div>
+          <h2 class="choice-card__title">{{ i18n "nav_services" | default "Services" }}</h2>
+          <p class="choice-card__desc">
+            {{ i18n "choice_services_desc" | default "Professional repair and maintenance of commercial refrigeration, display cases, ice machines and kitchen equipment." }}
+          </p>
+          <span class="choice-card__cta">{{ i18n "choice_explore_services" | default "View Services" }} →</span>
+        </div>
+      </a>
+
+      {{/* Clients card */}}
+      <a href="{{ "clients/" | relLangURL }}" class="choice-card no-underline">
+        <div class="choice-card__img-wrap">
+          <img src="/images/hero-clients.jpg" alt="{{ i18n "nav_clients" | default "Clients" }}" class="choice-card__img" />
+          <div class="choice-card__overlay"></div>
+        </div>
+        <div class="choice-card__body">
+          <div class="choice-card__icon">🏢</div>
+          <h2 class="choice-card__title">{{ i18n "nav_clients" | default "Clients" }}</h2>
+          <p class="choice-card__desc">
+            {{ i18n "choice_clients_desc" | default "Trusted by leading retail chains, restaurant franchises and supermarkets across Ukraine." }}
+          </p>
+          <span class="choice-card__cta">{{ i18n "choice_explore_clients" | default "Our Clients" }} →</span>
+        </div>
+      </a>
+
+    </div>
+  </section>
+
+{{ end }}

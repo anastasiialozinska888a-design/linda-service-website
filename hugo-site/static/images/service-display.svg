@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="800" height="450">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#030f1e"/>
+      <stop offset="100%" style="stop-color:#061525"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="450" fill="url(#bg)"/>
+  <!-- Display case silhouette -->
+  <g transform="translate(80,80)">
+    <rect x="0" y="0" width="640" height="260" rx="8" fill="#0a1e30" stroke="#1a7abd" stroke-width="2"/>
+    <!-- Glass shelves -->
+    <rect x="20" y="50" width="600" height="4" rx="2" fill="#38b4f5" opacity="0.3"/>
+    <rect x="20" y="130" width="600" height="4" rx="2" fill="#38b4f5" opacity="0.3"/>
+    <rect x="20" y="210" width="600" height="4" rx="2" fill="#38b4f5" opacity="0.3"/>
+    <!-- Products on shelves -->
+    <rect x="40" y="20" width="30" height="28" rx="3" fill="#0d3050" stroke="#38b4f5" stroke-width="1" opacity="0.7"/>
+    <rect x="80" y="20" width="30" height="28" rx="3" fill="#0d3050" stroke="#38b4f5" stroke-width="1" opacity="0.7"/>
+    <rect x="120" y="20" width="30" height="28" rx="3" fill="#0d3050" stroke="#38b4f5" stroke-width="1" opacity="0.7"/>
+    <rect x="40" y="100" width="30" height="28" rx="3" fill="#0d3050" stroke="#60c8f5" stroke-width="1" opacity="0.6"/>
+    <rect x="80" y="100" width="30" height="28" rx="3" fill="#0d3050" stroke="#60c8f5" stroke-width="1" opacity="0.6"/>
+    <!-- LED strip -->
+    <rect x="0" y="0" width="640" height="8" rx="4" fill="#38b4f5" opacity="0.15"/>
+    <!-- Temp panel -->
+    <rect x="560" y="15" width="60" height="30" rx="4" fill="#041018" stroke="#38b4f5" stroke-width="1"/>
+    <text x="590" y="35" font-family="monospace" font-size="14" fill="#38b4f5" text-anchor="middle">+2°C</text>
+    <!-- Compressor bottom -->
+    <rect x="0" y="260" width="640" height="50" rx="4" fill="#061525" stroke="#0d4a75" stroke-width="1"/>
+    <circle cx="80" cy="285" r="15" fill="#0a1e30" stroke="#38b4f5" stroke-width="1" opacity="0.6"/>
+    <circle cx="80" cy="285" r="8" fill="#041018"/>
+    <line x1="110" y1="278" x2="580" y2="278" stroke="#38b4f5" stroke-width="1" opacity="0.3"/>
+    <line x1="110" y1="290" x2="580" y2="290" stroke="#38b4f5" stroke-width="1" opacity="0.2"/>
+  </g>
+  <text x="400" y="420" font-family="Avenir, Helvetica, sans-serif" font-size="14" fill="#38b4f5" text-anchor="middle" opacity="0.6" letter-spacing="3">DISPLAY CASE REPAIR</text>
+</svg>

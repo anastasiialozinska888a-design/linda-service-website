@@ -1,0 +1,34 @@
+<nav class="site-nav" role="navigation">
+
+  <div class="site-nav__bar flex items-center justify-between pv3 ph3 ph4-l">
+    <a href="{{ .Site.Home.RelPermalink }}" class="site-nav__logo no-underline" aria-label="Linda Service">
+      <img src="/images/logo.svg" alt="Linda Service" class="site-nav__logo-img" />
+    </a>
+    <label for="nav-toggle" class="site-nav__hamburger db dn-l pointer pa1" aria-label="Menu">
+      <span class="nav-bar"></span>
+      <span class="nav-bar"></span>
+      <span class="nav-bar"></span>
+    </label>
+  </div>
+
+  <input type="checkbox" id="nav-toggle" class="site-nav__check" aria-hidden="true">
+
+  <div class="site-nav__menu ph3 ph4-l pb3 pb0-l">
+    <div class="site-nav__inner flex flex-column flex-row-l items-start items-center-l justify-end-l">
+      {{ if .Site.Menus.main }}
+        <ul class="list pl0 ma0 flex flex-column flex-row-l items-start items-center-l w-100 w-auto-l">
+          {{ range .Site.Menus.main }}
+            <li class="mb2 mb0-l mr0 mr4-l">
+              <a class="site-nav__link f6 fw5 white-80 hover-white no-underline ttu tracked"
+                 href="{{ .URL }}">{{ .Name }}</a>
+            </li>
+          {{ end }}
+        </ul>
+      {{ end }}
+      <div class="mt3 mt0-l ml0 ml3-l">
+        {{ partial "i18nlist.html" . }}
+      </div>
+    </div>
+  </div>
+
+</nav>

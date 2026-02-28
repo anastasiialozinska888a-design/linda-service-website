@@ -1,0 +1,4 @@
+.DS_Store
+hugo-site/public/
+hugo-site/resources/
+hugo-site/.hugo_build.lock

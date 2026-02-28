@@ -1,0 +1,16 @@
+<footer class="{{ .Site.Params.background_color_class | default "bg-black" }} bottom-0 w-100 pa3" role="contentinfo">
+  <div class="flex justify-between items-center flex-wrap" style="gap:1rem;">
+    <div class="flex items-center" style="gap:1rem;">
+      <img src="/images/logo.svg" alt="Linda Service" style="height:32px; width:auto; opacity:.7;" />
+      <span class="f7 fw4 white-40">
+        &copy; {{ now.Format "2006" }} Linda Service — {{ i18n "footer_rights" | default "All rights reserved" }}
+      </span>
+    </div>
+    <div class="flex items-center" style="gap:1.5rem;">
+      <a href="tel:+380501234567" class="f7 white-50 no-underline dim">📞 +38 050 123 45 67</a>
+      <div class="flex items-center">
+        {{ partial "i18nlist.html" . }}
+      </div>
+    </div>
+  </div>
+</footer>

@@ -1,0 +1,16 @@
+{{ if .IsTranslated }}
+<div class="lang-switcher flex items-center ml3">
+  {{/* Current language — highlighted */}}
+  <span class="lang-btn lang-btn--active f6 fw6 ttu tracked pv1 ph2 br2 mr1">
+    {{ .Lang | upper }}
+  </span>
+  {{/* Other language(s) */}}
+  {{ range .Translations }}
+  <a href="{{ .RelPermalink }}"
+     class="lang-btn f6 fw4 ttu tracked pv1 ph2 br2 white-60 hover-white no-underline"
+     lang="{{ .Lang }}">
+    {{ .Lang | upper }}
+  </a>
+  {{ end }}
+</div>
+{{ end }}

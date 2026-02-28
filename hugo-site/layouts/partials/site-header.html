@@ -1,0 +1,22 @@
+{{/* Get featured image: page param → site param */}}
+{{ $img := .Params.featured_image | default .Site.Params.featured_image }}
+
+<header class="site-hero" style="background-image: url('{{ $img | relURL }}');">
+  <div class="site-hero__overlay">
+    <div class="site-hero__ice-tint"></div>
+    {{ partial "site-navigation.html" . }}
+    <div class="site-hero__text tc ph3 ph4-l">
+      <h1 class="hero-title f3 f-subheadline-l fw2 white-90 mb0 lh-title">
+        {{ .Title | default .Site.Title }}
+      </h1>
+      {{ with .Params.description }}
+        <h2 class="hero-subtitle fw1 f6 f3-l white-70 measure-wide center lh-copy mt3 mb0">
+          {{ . }}
+        </h2>
+      {{ end }}
+      {{ with .Params.hero_cta }}
+        <a href="{{ .url }}" class="hero-cta no-underline">{{ .label }}</a>
+      {{ end }}
+    </div>
+  </div>
+</header>

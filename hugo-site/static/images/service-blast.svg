@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="800" height="450">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#020d1a"/>
+      <stop offset="100%" style="stop-color:#071e35"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" style="stop-color:#1a6fa8;stop-opacity:0.25"/>
+      <stop offset="100%" style="stop-color:#020d1a;stop-opacity:0"/>
+    </radialGradient>
+  </defs>
+  <rect width="800" height="450" fill="url(#bg)"/>
+  <rect width="800" height="450" fill="url(#glow)"/>
+  <g transform="translate(300,80)" opacity="0.5" stroke="#38b4f5" stroke-width="2" stroke-linecap="round" fill="none">
+    <line x1="100" y1="0" x2="100" y2="280"/>
+    <line x1="0" y1="140" x2="200" y2="140"/>
+    <line x1="29.3" y1="29.3" x2="170.7" y2="250.7"/>
+    <line x1="170.7" y1="29.3" x2="29.3" y2="250.7"/>
+    <line x1="100" y1="0" x2="74" y2="26"/><line x1="100" y1="0" x2="126" y2="26"/>
+    <line x1="100" y1="280" x2="74" y2="254"/><line x1="100" y1="280" x2="126" y2="254"/>
+    <line x1="0" y1="140" x2="26" y2="114"/><line x1="0" y1="140" x2="26" y2="166"/>
+    <line x1="200" y1="140" x2="174" y2="114"/><line x1="200" y1="140" x2="174" y2="166"/>
+    <circle cx="100" cy="140" r="14" fill="#38b4f5" stroke="none" opacity="0.6"/>
+  </g>
+  <text x="400" y="420" font-family="Avenir, Helvetica, sans-serif" font-size="14" fill="#38b4f5" text-anchor="middle" opacity="0.6" letter-spacing="3">LINDA SERVICE</text>
+</svg>

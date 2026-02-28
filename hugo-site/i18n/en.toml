@@ -1,0 +1,89 @@
+[nav_services]
+other = "Services"
+
+[nav_clients]
+other = "Clients"
+
+[nav_about]
+other = "About"
+
+[nav_contact]
+other = "Contact"
+
+[choice_services_desc]
+other = "Professional repair and maintenance of commercial refrigeration, display cases, ice machines and kitchen equipment."
+
+[choice_clients_desc]
+other = "Trusted by leading retail chains, restaurant franchises and supermarkets across Ukraine."
+
+[choice_explore_services]
+other = "View Services"
+
+[choice_explore_clients]
+other = "Our Clients"
+
+[stat_clients]
+other = "Clients Served"
+
+[stat_years]
+other = "Years Experience"
+
+[stat_support]
+other = "Emergency Support"
+
+[stat_uptime]
+other = "Uptime Guaranteed"
+
+[view_details]
+other = "View Details"
+
+[contact_now]
+other = "Contact Now"
+
+[view_case]
+other = "View Case"
+
+[service_details]
+other = "Service Details"
+
+[response_time]
+other = "Response Time"
+
+[warranty]
+other = "Warranty"
+
+[availability]
+other = "Availability"
+
+[coverage]
+other = "Coverage"
+
+[contact_whatsapp]
+other = "WhatsApp Us"
+
+[request_quote]
+other = "Request a Quote"
+
+[client_info]
+other = "Client Info"
+
+[industry]
+other = "Industry"
+
+[locations]
+other = "Locations"
+
+[equipment]
+other = "Equipment"
+
+[partner_since]
+other = "Partner since"
+
+[since]
+other = "since"
+
+[become_client]
+other = "Become a Client"
+
+[footer_rights]
+other = "All rights reserved"

@@ -1,0 +1,106 @@
+baseURL = "https://linda-service.ua/"
+languageCode = "uk"
+title = "Linda Service — Ремонт холодильного обладнання"
+theme = "ananke"
+
+defaultContentLanguage = "uk"
+defaultContentLanguageInSubDir = false
+
+[languages]
+  [languages.uk]
+    languageName = "Українська"
+    weight = 1
+    contentDir = "content/uk"
+    title = "Linda Service — Ремонт холодильного обладнання"
+    [languages.uk.params]
+      description = "Профессійний ремонт холодильного обладнання для великого бізнесу"
+  [languages.en]
+    languageName = "English"
+    weight = 2
+    contentDir = "content/en"
+    title = "Linda Service — Commercial Refrigeration Repair"
+    [languages.en.params]
+      description = "Professional refrigeration & equipment repair for large businesses"
+  [languages.pl]
+    languageName = "Polski"
+    weight = 3
+    contentDir = "content/pl"
+    title = "Linda Service — Serwis Chłodniczy dla Biznesu"
+    [languages.pl.params]
+      description = "Profesjonalny serwis urządzeń chłodniczych dla dużych firm"
+
+[params]
+  author = "Linda Service"
+  description = "Профессійний ремонт холодильного обладнання для великого бізнесу"
+  featured_image = "/images/hero.jpg"
+  body_classes = "avenir bg-near-black"
+  background_color_class = "bg-black"
+  cover_dimming_class = "bg-black-70"
+  featured_image_class = "cover bg-center"
+  text_color = "light-silver"
+  post_content_classes = "avenir"
+  custom_css = ["custom.css"]
+  recent_posts_number = 6
+  mainSections = ["services", "clients"]
+
+[params.ananke]
+  show_recent_posts = true
+
+[menu]
+  [[menu.main]]
+    name = "Послуги"
+    url = "/services/"
+    weight = 1
+  [[menu.main]]
+    name = "Клієнти"
+    url = "/clients/"
+    weight = 2
+  [[menu.main]]
+    name = "Про нас"
+    url = "/about/"
+    weight = 3
+  [[menu.main]]
+    name = "Контакти"
+    url = "/contact/"
+    weight = 4
+
+[languages.en.menu]
+  [[languages.en.menu.main]]
+    name = "Services"
+    url = "/en/services/"
+    weight = 1
+  [[languages.en.menu.main]]
+    name = "Clients"
+    url = "/en/clients/"
+    weight = 2
+  [[languages.en.menu.main]]
+    name = "About"
+    url = "/en/about/"
+    weight = 3
+  [[languages.en.menu.main]]
+    name = "Contact"
+    url = "/en/contact/"
+    weight = 4
+
+[languages.pl.menu]
+  [[languages.pl.menu.main]]
+    name = "Usługi"
+    url = "/pl/services/"
+    weight = 1
+  [[languages.pl.menu.main]]
+    name = "Klienci"
+    url = "/pl/clients/"
+    weight = 2
+  [[languages.pl.menu.main]]
+    name = "O nas"
+    url = "/pl/about/"
+    weight = 3
+  [[languages.pl.menu.main]]
+    name = "Kontakt"
+    url = "/pl/contact/"
+    weight = 4
+
+[markup]
+  [markup.goldmark]
+    [markup.goldmark.renderer]
+      unsafe = true

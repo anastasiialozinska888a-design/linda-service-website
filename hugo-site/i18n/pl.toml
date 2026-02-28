@@ -1,0 +1,89 @@
+[nav_services]
+other = "Usługi"
+
+[nav_clients]
+other = "Klienci"
+
+[nav_about]
+other = "O nas"
+
+[nav_contact]
+other = "Kontakt"
+
+[choice_services_desc]
+other = "Profesjonalny serwis i naprawa urządzeń chłodniczych, witryn, maszyn do lodu i sprzętu kuchennego."
+
+[choice_clients_desc]
+other = "Zaufały nam wiodące sieci handlowe, restauracyjne franczyzy i supermarkety na Ukrainie."
+
+[choice_explore_services]
+other = "Zobacz usługi"
+
+[choice_explore_clients]
+other = "Nasi klienci"
+
+[stat_clients]
+other = "Obsłużonych klientów"
+
+[stat_years]
+other = "Lat doświadczenia"
+
+[stat_support]
+other = "Wsparcie awaryjne"
+
+[stat_uptime]
+other = "Gwarantowana dostępność"
+
+[view_details]
+other = "Szczegóły"
+
+[contact_now]
+other = "Skontaktuj się"
+
+[view_case]
+other = "Szczegóły"
+
+[service_details]
+other = "Szczegóły usługi"
+
+[response_time]
+other = "Czas reakcji"
+
+[warranty]
+other = "Gwarancja"
+
+[availability]
+other = "Dostępność"
+
+[coverage]
+other = "Obszar obsługi"
+
+[contact_whatsapp]
+other = "Napisz na WhatsApp"
+
+[request_quote]
+other = "Poproś o wycenę"
+
+[client_info]
+other = "Informacje o kliencie"
+
+[industry]
+other = "Branża"
+
+[locations]
+other = "Lokalizacje"
+
+[equipment]
+other = "Sprzęt"
+
+[partner_since]
+other = "Partner od"
+
+[since]
+other = "od"
+
+[become_client]
+other = "Zostań klientem"
+
+[footer_rights]
+other = "Wszelkie prawa zastrzeżone"

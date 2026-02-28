@@ -1,0 +1,89 @@
+[nav_services]
+other = "Послуги"
+
+[nav_clients]
+other = "Клієнти"
+
+[nav_about]
+other = "Про нас"
+
+[nav_contact]
+other = "Контакти"
+
+[choice_services_desc]
+other = "Професійний ремонт холодильного обладнання, вітрин, льодогенераторів та кухонного устаткування."
+
+[choice_clients_desc]
+other = "Нам довіряють провідні мережі супермаркетів, ресторанні франшизи та рітейл-мережі України."
+
+[choice_explore_services]
+other = "Дивитися послуги"
+
+[choice_explore_clients]
+other = "Наші клієнти"
+
+[stat_clients]
+other = "Обслужено клієнтів"
+
+[stat_years]
+other = "Років досвіду"
+
+[stat_support]
+other = "Екстрена підтримка"
+
+[stat_uptime]
+other = "Гарантія роботи"
+
+[view_details]
+other = "Детальніше"
+
+[contact_now]
+other = "Зв'язатися"
+
+[view_case]
+other = "Детальніше"
+
+[service_details]
+other = "Деталі послуги"
+
+[response_time]
+other = "Час відгуку"
+
+[warranty]
+other = "Гарантія"
+
+[availability]
+other = "Доступність"
+
+[coverage]
+other = "Зона охоплення"
+
+[contact_whatsapp]
+other = "Написати у WhatsApp"
+
+[request_quote]
+other = "Запросити прорахунок"
+
+[client_info]
+other = "Інформація про клієнта"
+
+[industry]
+other = "Галузь"
+
+[locations]
+other = "Локацій"
+
+[equipment]
+other = "Обладнання"
+
+[partner_since]
+other = "Партнер з"
+
+[since]
+other = "з"
+
+[become_client]
+other = "Стати клієнтом"
+
+[footer_rights]
+other = "Всі права захищені"

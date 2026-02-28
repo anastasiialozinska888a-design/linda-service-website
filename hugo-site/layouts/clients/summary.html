@@ -1,0 +1,55 @@
+{{ $img := .Params.featured_image | default .Site.Params.featured_image }}
+
+<article class="car-card br3 overflow-hidden ba flex flex-column">
+
+  <a href="{{ .RelPermalink }}" class="car-card__img-wrap db overflow-hidden relative" aria-label="{{ .Title }}">
+    <img src="{{ $img }}" alt="{{ .Title }}" class="car-card__img w-100" loading="lazy" />
+    {{ with .Params.industry }}
+      <span class="car-card__badge car-card__badge--available">{{ . }}</span>
+    {{ end }}
+  </a>
+
+  <div class="car-card__body flex flex-column flex-auto">
+
+    {{ with .Params.industry }}
+      <span class="f7 ttu tracked gold mb2 fw6" style="letter-spacing:.1em;">{{ . }}</span>
+    {{ end }}
+
+    <h2 class="car-card__title f4 fw6 mt0 mb2 lh-title">
+      <a href="{{ .RelPermalink }}" class="no-underline dim">{{ .Title }}</a>
+    </h2>
+
+    {{ with .Params.description }}
+      <p class="f6 lh-copy mt0 mb0 flex-auto">{{ . }}</p>
+    {{ end }}
+
+    <div class="car-card__specs flex flex-wrap">
+      {{ with .Params.locations }}
+        <span class="car-spec">
+          <span class="car-spec__icon">📍</span>
+          <span>{{ . }}</span>
+        </span>
+      {{ end }}
+      {{ with .Params.equipment }}
+        <span class="car-spec">
+          <span class="car-spec__icon">❄️</span>
+          <span>{{ . }}</span>
+        </span>
+      {{ end }}
+      {{ with .Params.since }}
+        <span class="car-spec">
+          <span class="car-spec__icon">📅</span>
+          <span>{{ i18n "since" | default "since" }} {{ . }}</span>
+        </span>
+      {{ end }}
+    </div>
+
+    <div class="car-card__actions flex flex-column flex-row-ns">
+      <a href="{{ .RelPermalink }}"
+         class="car-card__cta car-card__cta--outline flex-auto tc no-underline">
+        {{ i18n "view_case" | default "View Case" }}
+      </a>
+    </div>
+
+  </div>
+</article>

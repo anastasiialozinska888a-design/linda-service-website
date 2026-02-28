@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="800" height="450">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#020d1a"/>
+      <stop offset="100%" style="stop-color:#071e35"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" style="stop-color:#1a6fa8;stop-opacity:0.3"/>
+      <stop offset="100%" style="stop-color:#020d1a;stop-opacity:0"/>
+    </radialGradient>
+  </defs>
+  <rect width="800" height="450" fill="url(#bg)"/>
+  <rect width="800" height="450" fill="url(#glow)"/>
+  <!-- Large fridge unit -->
+  <g transform="translate(240,40)">
+    <rect x="0" y="0" width="320" height="360" rx="14" fill="#0a1e30" stroke="#1a7abd" stroke-width="2"/>
+    <rect x="12" y="12" width="296" height="152" rx="8" fill="#061525" stroke="#38b4f5" stroke-width="1" opacity="0.6"/>
+    <rect x="12" y="178" width="296" height="170" rx="8" fill="#061525" stroke="#38b4f5" stroke-width="1" opacity="0.4"/>
+    <rect x="18" y="100" width="10" height="60" rx="5" fill="#38b4f5" opacity="0.8"/>
+    <rect x="18" y="270" width="10" height="60" rx="5" fill="#60c8f5" opacity="0.6"/>
+    <rect x="220" y="22" width="80" height="40" rx="6" fill="#041018" stroke="#38b4f5" stroke-width="1"/>
+    <text x="260" y="47" font-family="monospace" font-size="20" fill="#38b4f5" text-anchor="middle" opacity="0.9">-18°C</text>
+    <line x1="0" y1="165" x2="320" y2="165" stroke="#1a7abd" stroke-width="2" opacity="0.6"/>
+    <circle cx="270" cy="270" r="30" fill="#071828" stroke="#38b4f5" stroke-width="2" opacity="0.7"/>
+    <circle cx="270" cy="270" r="18" fill="#0d2840"/>
+    <text x="270" y="276" font-family="monospace" font-size="10" fill="#60c8f5" text-anchor="middle">FAN</text>
+  </g>
+  <!-- Snowflake icon top left -->
+  <g transform="translate(120,120)" opacity="0.25" stroke="#60c8f5" stroke-width="2" stroke-linecap="round">
+    <line x1="0" y1="-50" x2="0" y2="50"/>
+    <line x1="-50" y1="0" x2="50" y2="0"/>
+    <line x1="-35.4" y1="-35.4" x2="35.4" y2="35.4"/>
+    <line x1="35.4" y1="-35.4" x2="-35.4" y2="35.4"/>
+    <line x1="0" y1="-50" x2="-13" y2="-37"/><line x1="0" y1="-50" x2="13" y2="-37"/>
+    <line x1="0" y1="50" x2="-13" y2="37"/><line x1="0" y1="50" x2="13" y2="37"/>
+    <line x1="-50" y1="0" x2="-37" y2="-13"/><line x1="-50" y1="0" x2="-37" y2="13"/>
+    <line x1="50" y1="0" x2="37" y2="-13"/><line x1="50" y1="0" x2="37" y2="13"/>
+    <circle cx="0" cy="0" r="5" fill="#60c8f5"/>
+  </g>
+  <text x="400" y="420" font-family="Avenir, Helvetica, sans-serif" font-size="14" fill="#38b4f5" text-anchor="middle" opacity="0.6" letter-spacing="3">REFRIGERATION REPAIR</text>
+</svg>

@@ -1,0 +1,64 @@
+{{ $img := .Params.featured_image | default .Site.Params.featured_image }}
+
+<article class="car-card br3 overflow-hidden ba flex flex-column">
+
+  {{/* ── Thumbnail ── */}}
+  <a href="{{ .RelPermalink }}" class="car-card__img-wrap db overflow-hidden relative" aria-label="{{ .Title }}">
+    <img src="{{ $img }}" alt="{{ .Title }}" class="car-card__img w-100" loading="lazy" />
+    {{ with .Params.badge }}
+      <span class="car-card__badge car-card__badge--available">{{ . }}</span>
+    {{ end }}
+  </a>
+
+  {{/* ── Body ── */}}
+  <div class="car-card__body flex flex-column flex-auto">
+
+    {{ with .Params.service_type }}
+      <span class="f7 ttu tracked gold mb2 fw6" style="letter-spacing:.1em;">{{ . }}</span>
+    {{ end }}
+
+    <h2 class="car-card__title f4 fw6 mt0 mb2 lh-title">
+      <a href="{{ .RelPermalink }}" class="no-underline dim">{{ .Title }}</a>
+    </h2>
+
+    {{ with .Params.description }}
+      <p class="f6 lh-copy mt0 mb0 flex-auto">{{ . }}</p>
+    {{ end }}
+
+    {{/* ── Feature specs ── */}}
+    <div class="car-card__specs flex flex-wrap">
+      {{ with .Params.response_time }}
+        <span class="car-spec">
+          <span class="car-spec__icon">⏱</span>
+          <span>{{ . }}</span>
+        </span>
+      {{ end }}
+      {{ with .Params.warranty }}
+        <span class="car-spec">
+          <span class="car-spec__icon">🛡</span>
+          <span>{{ . }}</span>
+        </span>
+      {{ end }}
+      {{ with .Params.availability }}
+        <span class="car-spec">
+          <span class="car-spec__icon">📞</span>
+          <span>{{ . }}</span>
+        </span>
+      {{ end }}
+    </div>
+
+    {{/* ── CTAs ── */}}
+    <div class="car-card__actions flex flex-column flex-row-ns">
+      <a href="{{ .RelPermalink }}"
+         class="car-card__cta car-card__cta--outline flex-auto tc no-underline">
+        {{ i18n "view_details" | default "View Details" }}
+      </a>
+      <a href="https://wa.me/380501234567?text={{ printf "Доброго дня! Мене цікавить послуга: %s. Можете надати інформацію?" .Title | urlquery }}"
+         target="_blank" rel="noopener"
+         class="car-card__cta car-card__cta--wa flex-auto tc no-underline">
+        💬 {{ i18n "contact_now" | default "Contact Now" }}
+      </a>
+    </div>
+
+  </div>
+</article>

@@ -1,0 +1,85 @@
+{{ define "header" }}
+  {{ partial "site-header.html" . }}
+{{ end }}
+
+{{ define "main" }}
+  {{ $waMsg := printf "Доброго дня! Мене цікавить послуга: %s. Будь ласка, надайте інформацію про вартість та терміни." .Title }}
+
+  <article class="car-single mw8 center ph3 ph4-l pv5">
+
+    {{/* ── Meta row ── */}}
+    <div class="flex flex-wrap items-center mb4" style="gap:.75rem;">
+      {{ with .Params.service_type }}
+        <span class="f7 ttu tracked gold fw7" style="letter-spacing:.12em;">{{ . }}</span>
+      {{ end }}
+      {{ with .Params.badge }}
+        <span class="f7 ttu tracked fw7 car-single__badge car-single__badge--available">{{ . }}</span>
+      {{ end }}
+    </div>
+
+    <div class="flex-l" style="gap:3rem;">
+
+      {{/* ── Main content ── */}}
+      <div class="car-single__content w-100 w-two-thirds-l">
+        <div class="nested-copy-line-height lh-copy avenir f5 light-silver">
+          {{ .Content }}
+        </div>
+      </div>
+
+      {{/* ── Sidebar ── */}}
+      <aside class="car-single__aside w-100 w-third-l mt4 mt0-l">
+
+        {{/* Service info card */}}
+        <div class="car-single__specs-card br3 pa4 mb4" style="background:#071828; border:1px solid rgba(56,180,245,.1);">
+          <h3 class="f6 ttu tracked gold fw7 mt0 mb3" style="letter-spacing:.1em;">{{ i18n "service_details" | default "Service Details" }}</h3>
+          <dl class="ma0">
+            {{ with .Params.response_time }}
+              <div class="spec-row flex justify-between pv2 bb b--white-05">
+                <dt class="silver f6">{{ i18n "response_time" | default "Response Time" }}</dt>
+                <dd class="fw6 f6 ma0" style="color:#e8f6fd;">{{ . }}</dd>
+              </div>
+            {{ end }}
+            {{ with .Params.warranty }}
+              <div class="spec-row flex justify-between pv2 bb b--white-05">
+                <dt class="silver f6">{{ i18n "warranty" | default "Warranty" }}</dt>
+                <dd class="fw6 f6 ma0" style="color:#e8f6fd;">{{ . }}</dd>
+              </div>
+            {{ end }}
+            {{ with .Params.availability }}
+              <div class="spec-row flex justify-between pv2 bb b--white-05">
+                <dt class="silver f6">{{ i18n "availability" | default "Availability" }}</dt>
+                <dd class="fw6 f6 ma0" style="color:#e8f6fd;">{{ . }}</dd>
+              </div>
+            {{ end }}
+            {{ with .Params.coverage }}
+              <div class="spec-row flex justify-between pv2">
+                <dt class="silver f6">{{ i18n "coverage" | default "Coverage" }}</dt>
+                <dd class="fw6 f6 ma0" style="color:#e8f6fd;">{{ . }}</dd>
+              </div>
+            {{ end }}
+          </dl>
+        </div>
+
+        {{/* CTA buttons */}}
+        <a href="https://wa.me/380501234567?text={{ $waMsg | urlquery }}"
+           target="_blank" rel="noopener"
+           class="car-single__wa-cta db tc no-underline w-100 pv3 br3 fw7 f5 mb3">
+          💬 {{ i18n "contact_whatsapp" | default "WhatsApp Us" }}
+        </a>
+
+        <a href="{{ "contact/" | relLangURL }}"
+           class="car-single__blue-cta db tc no-underline w-100 pv3 br3 fw7 f5 mb3">
+          📞 {{ i18n "request_quote" | default "Request a Quote" }}
+        </a>
+
+        {{/* Contact info */}}
+        <div class="tc" style="gap:.5rem; display:flex; flex-direction:column;">
+          <a href="tel:+380501234567" class="f6 silver no-underline dim db">📞 +38 050 123 45 67</a>
+          <a href="mailto:linda.service.ua@gmail.com" class="f6 silver no-underline dim db">✉️ linda.service.ua@gmail.com</a>
+        </div>
+
+      </aside>
+    </div>
+
+  </article>
+{{ end }}
